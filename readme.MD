@@ -1,0 +1,2 @@
+NAMA   :AZIZAH
+NIM    :25146045
